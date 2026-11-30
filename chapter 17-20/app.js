@@ -6,11 +6,7 @@ console.log(multidiaArray[0] + "<br>");
 
 // Q2
 
-var matrix = [
-    [0, 1, 2, 3],
-    [1, 0, 1, 2],
-    [2, 1, 0, 1]
-];
+var matrix = [[0, 1, 2, 3],[1, 0, 1, 2],[2, 1, 0, 1]];
 
 console.log(matrix[0] + "<br>");
 console.log(matrix[1] + "<br>");
